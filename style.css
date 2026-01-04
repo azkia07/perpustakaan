@@ -1,0 +1,38 @@
+body {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background-color: #000000;
+}
+
+.card {
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.table {
+  color: white;
+}
+
+h4 {
+  margin-bottom: 20px;
+}
+
+.form-control, .form-select {
+  background-color: #2a2a2a;
+  color: white;
+  border: 1px solid #444;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: #2a2a2a;
+  color: white;
+}
+
+.btn-dark {
+  background-color: #000000;
+}
